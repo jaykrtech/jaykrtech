@@ -1,66 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
-  <title id="t">Jay Kr. Student developer. React and Supabase.</title>
-  <desc id="d">A warm sunrise over layered hills with ripple rings. Text: Jay Kr., student developer, React and Supabase, security and systems built to last.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-labelledby="t d"> 
+  <title id="t">Jay Kr. Developer · curious, careful, still learning.</title>
+  <desc id="d">Tree rings around a glowing keyhole, with circuit traces growing outward, on a midnight background. Text: Jay Kr., Developer · curious, careful, still learning, security, and systems built to last.</desc>
   <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#F8F0DE"/>
-      <stop offset="0.55" stop-color="#F3E8D2"/>
-      <stop offset="1" stop-color="#EBCF8A"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#F6DC95" stop-opacity="0.95"/>
-      <stop offset="1" stop-color="#F6DC95" stop-opacity="0"/>
+    <radialGradient id="bg" cx="0.79" cy="0.5" r="0.85">
+      <stop offset="0" stop-color="#0F1B2D"/>
+      <stop offset="0.6" stop-color="#080D17"/>
+      <stop offset="1" stop-color="#05080F"/>
     </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F5B942" stop-opacity="0.85"/>
+      <stop offset="0.5" stop-color="#F5B942" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#F5B942" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#1B2A40"/></pattern>
     <clipPath id="card"><rect width="1280" height="360" rx="28"/></clipPath>
-    <path id="star" d="M0,-1 Q0,0 1,0 Q0,0 0,1 Q0,0 -1,0 Q0,0 0,-1 Z"/>
     <style>
-      .ring, .sun, .star, .txt, .hill { animation-fill-mode: both; transform-box: fill-box; transform-origin: center; }
-      .ring { animation: ripple 1.6s ease-out both; }
-      .r2 { animation-delay: .2s } .r3 { animation-delay: .4s } .r4 { animation-delay: .6s } .r5 { animation-delay: .8s }
-      .sun { animation: rise 1.6s cubic-bezier(.2,.7,.2,1) both; }
-      .hill { animation: rise 1.2s ease-out both; }
-      .h1 { animation-delay: .1s } .h2 { animation-delay: .25s } .h3 { animation-delay: .4s }
-      .star { animation: twinkle 1.2s ease-out both; }
-      .s2 { animation-delay: .9s } .s3 { animation-delay: 1.3s } .s4 { animation-delay: 1.7s } .s5 { animation-delay: 2.1s }
-      .txt { animation: fade .9s ease-out both; }
-      .t2 { animation-delay: .3s } .t3 { animation-delay: .6s }
-      @keyframes ripple { from { opacity: 0; transform: scale(.6); } }
-      @keyframes rise { from { opacity: 0; transform: translateY(40px); } }
-      @keyframes twinkle { from { opacity: 0; transform: scale(.3); } }
-      @keyframes fade { from { opacity: 0; transform: translateY(10px); } }
+      .ring, .trace, .node, .key, .glow, .ln { animation-fill-mode: both; transform-box: fill-box; transform-origin: center; }
+      .ring { fill: none; animation: grow 1.3s cubic-bezier(.2,.7,.2,1) both; }
+      .trace { fill: none; stroke: #34D399; stroke-opacity: .65; stroke-width: 2; stroke-linejoin: round; stroke-dasharray: 1; animation: draw 1.5s ease-in-out both; }
+      .node { fill: #34D399; animation: pop .5s ease-out both; }
+      .glow { animation: pulse 1.2s ease-in-out 1.4s 2 both; }
+      .key { animation: pop .8s ease-out 1.2s both; }
+      .ln { animation: fade .8s ease-out both; }
+      .l1 { animation-delay: .2s } .l2 { animation-delay: .6s } .l3 { animation-delay: 1.0s } .l4 { animation-delay: 1.4s }
+      @keyframes grow { from { opacity: 0; transform: scale(.15); } }
+      @keyframes draw { from { stroke-dashoffset: 1; } }
+      @keyframes pop { from { opacity: 0; transform: scale(.2); } }
+      @keyframes pulse { 50% { transform: scale(1.25); opacity: .65; } }
+      @keyframes fade { from { opacity: 0; transform: translateX(-14px); } }
       @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
     </style>
   </defs>
 
   <g clip-path="url(#card)">
-    <rect width="1280" height="360" fill="url(#sky)"/>
-    <circle cx="1010" cy="258" r="210" fill="url(#glow)"/>
+    <rect width="1280" height="360" fill="url(#bg)"/>
+    <rect width="1280" height="360" fill="url(#dots)" opacity="0.55"/>
 
-    <g fill="none" stroke="#C79A3E">
-      <circle class="ring r5" cx="1022" cy="258" r="300" stroke-opacity="0.12" stroke-width="2"/>
-      <circle class="ring r4" cx="1018" cy="258" r="244" stroke-opacity="0.20" stroke-width="2"/>
-      <circle class="ring r3" cx="1014" cy="258" r="190" stroke-opacity="0.30" stroke-width="2"/>
-      <circle class="ring r2" cx="1010" cy="258" r="140" stroke-opacity="0.42" stroke-width="2"/>
+    <g transform="rotate(0.0 1010 180)"><ellipse class="ring" style="animation-delay:0.00s" cx="1010" cy="180" rx="46.0" ry="45.0" stroke="#F5B942" stroke-opacity="0.95" stroke-width="3"/></g>
+    <g transform="rotate(9.5 1010 180)"><ellipse class="ring" style="animation-delay:0.08s" cx="1010" cy="180" rx="63.4" ry="61.6" stroke="#D2BE52" stroke-opacity="0.89" stroke-width="1.4"/></g>
+    <g transform="rotate(19.0 1010 180)"><ellipse class="ring" style="animation-delay:0.16s" cx="1010" cy="180" rx="77.6" ry="79.5" stroke="#AFC262" stroke-opacity="0.83" stroke-width="1.4"/></g>
+    <g transform="rotate(28.5 1010 180)"><ellipse class="ring" style="animation-delay:0.24s" cx="1010" cy="180" rx="92.1" ry="95.5" stroke="#8CC771" stroke-opacity="0.76" stroke-width="3"/></g>
+    <g transform="rotate(38.0 1010 180)"><ellipse class="ring" style="animation-delay:0.32s" cx="1010" cy="180" rx="111.2" ry="108.9" stroke="#69CC81" stroke-opacity="0.7" stroke-width="1.4"/></g>
+    <g transform="rotate(47.5 1010 180)"><ellipse class="ring" style="animation-delay:0.40s" cx="1010" cy="180" rx="128.2" ry="123.3" stroke="#46D191" stroke-opacity="0.64" stroke-width="1.4"/></g>
+    <g transform="rotate(57.0 1010 180)"><ellipse class="ring" style="animation-delay:0.48s" cx="1010" cy="180" rx="139.8" ry="141.8" stroke="#34D1A2" stroke-opacity="0.58" stroke-width="3"/></g>
+    <g transform="rotate(66.5 1010 180)"><ellipse class="ring" style="animation-delay:0.56s" cx="1010" cy="180" rx="155.9" ry="161.3" stroke="#35CDB3" stroke-opacity="0.52" stroke-width="1.4"/></g>
+    <g transform="rotate(76.0 1010 180)"><ellipse class="ring" style="animation-delay:0.64s" cx="1010" cy="180" rx="177.3" ry="176.1" stroke="#36C9C4" stroke-opacity="0.46" stroke-width="1.4"/></g>
+    <g transform="rotate(85.5 1010 180)"><ellipse class="ring" style="animation-delay:0.72s" cx="1010" cy="180" rx="191.7" ry="187.3" stroke="#37C5D5" stroke-opacity="0.39" stroke-width="3"/></g>
+    <g transform="rotate(95.0 1010 180)"><ellipse class="ring" style="animation-delay:0.80s" cx="1010" cy="180" rx="201.6" ry="201.9" stroke="#37C1E7" stroke-opacity="0.33" stroke-width="1.4"/></g>
+    <g transform="rotate(104.5 1010 180)"><ellipse class="ring" style="animation-delay:0.88s" cx="1010" cy="180" rx="221.3" ry="222.8" stroke="#38BDF8" stroke-opacity="0.27" stroke-width="1.4"/></g>
+
+    <circle class="glow" cx="1010" cy="180" r="58" fill="url(#glow)"/>
+    <g class="key">
+      <circle cx="1010" cy="172" r="15" fill="#05080F" stroke="#F5B942" stroke-width="2"/>
+      <path d="M 1003 180 L 997 208 H 1023 L 1017 180 Z" fill="#05080F" stroke="#F5B942" stroke-width="2" stroke-linejoin="round"/>
     </g>
-    <circle class="sun" cx="1010" cy="258" r="84" fill="#EBCF8A"/>
-    <circle class="sun" cx="1010" cy="258" r="84" fill="none" stroke="#C79A3E" stroke-opacity="0.45" stroke-width="2"/>
 
-    <use class="star s2" href="#star" transform="translate(842 78) scale(20)" fill="#E8C877"/>
-    <use class="star s3" href="#star" transform="translate(1168 70) scale(14)" fill="#C79A3E"/>
-    <use class="star s4" href="#star" transform="translate(1110 150) scale(9)" fill="#E8C877"/>
-    <use class="star s5" href="#star" transform="translate(690 150) scale(8)" fill="#C79A3E"/>
+    <path class="trace" style="animation-delay:1.30s" pathLength="1" d="M 800 120 H 760 L 730 90 V 40 H 420 L 396 16"/>
+    <circle class="node" style="animation-delay:2.30s" cx="396" cy="16" r="4.5"/>
+    <path class="trace" style="animation-delay:1.45s" pathLength="1" d="M 790 220 H 760 L 730 250 V 320 H 380 L 356 344"/>
+    <circle class="node" style="animation-delay:2.45s" cx="356" cy="344" r="4.5"/>
+    <path class="trace" style="animation-delay:1.60s" pathLength="1" d="M 1238 150 H 1262 L 1280 132"/>
+    <circle class="node" style="animation-delay:2.60s" cx="1280" cy="132" r="4.5"/>
+    <path class="trace" style="animation-delay:1.75s" pathLength="1" d="M 1226 230 H 1250 L 1270 250 V 340"/>
+    <circle class="node" style="animation-delay:2.75s" cx="1270" cy="340" r="4.5"/>
 
-    <path class="hill h1" d="M0 292 C210 250 390 304 570 284 S920 238 1280 292 L1280 360 L0 360 Z" fill="#E3CD9E"/>
-    <path class="hill h2" d="M0 318 C240 290 430 332 650 312 S1030 280 1280 316 L1280 360 L0 360 Z" fill="#C9A66B"/>
-    <path class="hill h3" d="M0 340 C300 322 560 352 860 336 S1140 326 1280 338 L1280 360 L0 360 Z" fill="#7A5230"/>
-
-    <g font-family="Georgia, 'Times New Roman', serif" fill="#2B2418">
-      <text class="txt" x="72" y="142" font-size="78" font-weight="700">Jay Kr.</text>
-    </g>
-    <g font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif">
-      <text class="txt t2" x="76" y="190" font-size="28" fill="#5A4A36">Student developer · React + Supabase</text>
-      <text class="txt t3" x="76" y="232" font-size="22" fill="#7A5230">Security, and systems built to last.</text>
+    <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">
+      <text class="ln l1" x="72" y="92" font-size="20" fill="#6EE7B7">~/jaykrtech $ whoami</text>
+      <text class="ln l2" x="70" y="170" font-size="76" font-weight="700" fill="#F1F5F9">Jay Kr.</text>
+      <text class="ln l3" x="74" y="214" font-size="26" fill="#94A3B8">Developer · curious, careful, still learning</text>
+      <text class="ln l4" x="74" y="258" font-size="22" fill="#F5B942">security, and systems built to last<tspan fill="#34D399">_</tspan></text>
     </g>
   </g>
-  <rect x="0.5" y="0.5" width="1279" height="359" rx="27.5" fill="none" stroke="#E8D7B0"/>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTozMmYwYTQ1Ny1mMzEzLTQ3YWItODRmMC1kMjJjMDQxYTlmZTAAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaG9XTlpvOrLYgVCldnCliTcAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo3MmYwYmY0ZC1iZTU5LTQ5YzQtYjE3Mi0wZmFjZmFkN2RhZTBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo/aVHUeHAUxkCvKgpkEBnAAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggd+O0h6CZXAY1Tb1CJqPWvfeWT+byISJr7+jEgLilGrakZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaJhjM4Y8Msb2s3uVJmOSexcAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIJOcDnEeLQuYf+SZYbCGVqrSpa1zO4VsK1wPMAtvzgSWZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GRDSZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjMyZjBhNDU3LWYzMTMtNDdhYi04NGYwLWQyMmMwNDFhOWZlMC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjdiMjRjYmRkLWI0NjEtNGNjMS04ZjYyLWM4ZGJiZGI1ODIyY3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCB347SHoJlcBjVNvUImo9a995ZP5vIhImvv6MSAuKUatqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggSikH+EKiSW2jMkdp2vhCjlI/P1/5gtnwS1vEofJpro+iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggONNGlzFL4NJsS7HpKAKKGIUnb7sy4hkVo3k9rbcUi0J0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQHOEXO4ifXk72TcQIOpzscY80jHy5j1KVPUSgHv18f0RYtbczezMh2hwtExnivofT3Lxf51K2VEnULbLgiEzMjQ=</c2pa:manifest></metadata></svg>
+  <rect x="0.5" y="0.5" width="1279" height="359" rx="27.5" fill="none" stroke="#1E2B40"/>
+</svg>
