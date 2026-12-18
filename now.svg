@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 160" width="1200" height="160" role="img" aria-labelledby="t">
+  <title id="t">Right now: data structures and algorithms in Python, and how computer networks work.</title>
+  <defs>
+    <style>
+      .tile { animation: up .7s ease-out both; }
+      .t2 { animation-delay: .25s }
+      @keyframes up { from { opacity: 0; transform: translateY(14px); } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+  <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">
+    <g class="tile">
+      <rect x="0.5" y="10.5" width="579" height="139" rx="22" fill="#0B1220" stroke="#1E2B40"/>
+      <text x="34" y="96" font-size="48" font-weight="700" fill="#F5B942">{ }</text>
+      <text x="136" y="76" font-size="22" font-weight="700" fill="#F1F5F9">Data structures and algorithms</text>
+      <text x="136" y="108" font-size="19" fill="#94A3B8">Python, one problem at a time</text>
+    </g>
+    <g class="tile t2" transform="translate(620 0)">
+      <rect x="0.5" y="10.5" width="579" height="139" rx="22" fill="#0B1220" stroke="#1E2B40"/>
+      <g stroke="#34D399" stroke-width="2" stroke-opacity="0.8">
+        <line x1="40" y1="108" x2="72" y2="52"/>
+        <line x1="72" y1="52" x2="104" y2="108"/>
+        <line x1="40" y1="108" x2="104" y2="108"/>
+      </g>
+      <g fill="#34D399">
+        <circle cx="40" cy="108" r="8"/>
+        <circle cx="72" cy="52" r="8"/>
+        <circle cx="104" cy="108" r="8"/>
+      </g>
+      <text x="136" y="76" font-size="22" font-weight="700" fill="#F1F5F9">How networks really work</text>
+      <text x="136" y="108" font-size="19" fill="#94A3B8">Kurose and Ross, on paper</text>
+    </g>
+  </g>
+</svg>
