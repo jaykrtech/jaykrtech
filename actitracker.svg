@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t">
+  <title id="t">ActiTracker: activity points, tracked and approved. Version 1 is live, version 2 is in progress.</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F8F0DE"/>
+      <stop offset="1" stop-color="#EBCF8A"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="1200" height="300" rx="28"/></clipPath>
+    <style>
+      .row { animation: slide .7s ease-out both; }
+      .r2 { animation-delay: .2s } .r3 { animation-delay: .4s }
+      @keyframes slide { from { opacity: 0; transform: translateX(30px); } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <g fill="none" stroke="#C79A3E" stroke-width="2">
+      <circle cx="1190" cy="10" r="110" stroke-opacity="0.30"/>
+      <circle cx="1190" cy="10" r="180" stroke-opacity="0.20"/>
+      <circle cx="1190" cy="10" r="250" stroke-opacity="0.12"/>
+    </g>
+    <path d="M0 262 C200 238 380 276 580 258 S900 236 1200 262 V300 H0 Z" fill="#E3CD9E"/>
+    <path d="M0 284 C260 266 480 296 720 282 S1040 270 1200 284 V300 H0 Z" fill="#C9A66B"/>
+
+    <g font-family="Georgia, 'Times New Roman', serif">
+      <text x="60" y="118" font-size="58" font-weight="700" fill="#2B2418">ActiTracker</text>
+    </g>
+    <g font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif">
+      <text x="62" y="162" font-size="24" fill="#5A4A36">Activity points, tracked and approved.</text>
+      <rect x="62" y="190" width="118" height="36" rx="18" fill="#2F6B3F"/>
+      <text x="121" y="214" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">v1 live</text>
+      <rect x="194" y="190" width="170" height="36" rx="18" fill="#7A5230"/>
+      <text x="279" y="214" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">v2 in progress</text>
+
+      <g class="row">
+        <rect x="700" y="40" width="420" height="58" rx="18" fill="#FBF4E4" stroke="#E8D7B0"/>
+        <rect x="724" y="62" width="210" height="14" rx="7" fill="#E9DABB"/>
+        <rect x="960" y="55" width="136" height="28" rx="14" fill="#2F6B3F"/>
+        <text x="1028" y="75" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">Approved</text>
+      </g>
+      <g class="row r2">
+        <rect x="700" y="112" width="420" height="58" rx="18" fill="#FBF4E4" stroke="#E8D7B0"/>
+        <rect x="724" y="134" width="170" height="14" rx="7" fill="#E9DABB"/>
+        <rect x="960" y="127" width="136" height="28" rx="14" fill="#7A5230"/>
+        <text x="1028" y="147" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">Waiting</text>
+      </g>
+      <g class="row r3">
+        <rect x="700" y="184" width="420" height="58" rx="18" fill="#FBF4E4" stroke="#E8D7B0"/>
+        <rect x="724" y="206" width="240" height="14" rx="7" fill="#E9DABB"/>
+        <rect x="990" y="199" width="106" height="28" rx="14" fill="#A63A2B"/>
+        <text x="1043" y="219" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">Rejected</text>
+      </g>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="27.5" fill="none" stroke="#E8D7B0"/>
+</svg>
